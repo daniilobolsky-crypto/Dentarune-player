@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing ambient blue backlight aura behind the infinity play loop -->
+    <path
+        android:pathData="M 54,54 m -24,0 a 24,14 0 1,0 48,0 a 24,14 0 1,0 -48,0"
+        android:strokeWidth="18"
+        android:strokeColor="#332979FF" />
+
+    <!-- Infinity Loop (Double Loop) in vibrant neon blue/cyan -->
+    <!-- Left Loop -->
+    <path
+        android:pathData="M54,54 C46,42 34,42 27,48 C20,54 20,62 27,68 C34,74 46,66 54,54 Z"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="42"
+                android:endX="54"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00E5FF" />
+                <item android:offset="1.0" android:color="#2979FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Loop -->
+    <path
+        android:pathData="M54,54 C62,42 74,42 81,48 C88,54 88,62 81,68 C74,74 62,66 54,54 Z"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="54"
+                android:startY="42"
+                android:endX="88"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2979FF" />
+                <item android:offset="1.0" android:color="#3D5AFE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dynamic Crossing Shuffle Arrows at the bottom/top loops -->
+    <path
+        android:pathData="M78,44 L84,44 L84,50"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:pathData="M30,64 L24,64 L24,58"
+        android:strokeColor="#2979FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Center Play Triangle (Pure Crisp White) -->
+    <path
+        android:pathData="M50,44 L63,54 L50,64 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Ambient sparkle light dot -->
+    <path
+        android:pathData="M54,34 A2.5,2.5 0 1,1 53.9,34 Z"
+        android:fillColor="#8000E5FF" />
+</vector>

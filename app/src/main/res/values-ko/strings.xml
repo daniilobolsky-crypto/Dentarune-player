@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">뮤직</string>
+    <string name="tab_playlists">플레이리스트</string>
+    <string name="tab_albums">앨범</string>
+    <string name="tab_tracks">곡</string>
+    <string name="tab_artists">아티스트</string>
+    <string name="tab_folders">폴더</string>
+    <string name="tab_favorites">즐겨찾기</string>
+    <string name="search_placeholder">곡, 앨범, 아티스트 검색…</string>
+    <string name="shuffle_all">셔플</string>
+    <string name="play">재생</string>
+    <string name="pause">일시정지</string>
+    <string name="next">다음</string>
+    <string name="previous">이전</string>
+    <string name="queue_title">재생 대기열</string>
+    <string name="queue_empty">대기열이 비어 있습니다</string>
+    <plurals name="tracks_count">
+        <item quantity="other">%1$d곡</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">앨범 %1$d개</item>
+    </plurals>
+    <plurals name="artists_count">
+        <item quantity="other">아티스트 %1$d명</item>
+    </plurals>
+    <plurals name="playlists_count">
+        <item quantity="other">플레이리스트 %1$d개</item>
+    </plurals>
+    <plurals name="folders_count">
+        <item quantity="other">폴더 %1$d개</item>
+    </plurals>
+    <plurals name="seconds_count">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="minutes_count">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="hours_count">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <plurals name="files_count">
+        <item quantity="other">파일 %1$d개</item>
+    </plurals>
+    <plurals name="peers_count">
+        <item quantity="other">참여자 %1$d명</item>
+    </plurals>
+    <plurals name="plays_count">
+        <item quantity="other">%1$d회 재생</item>
+    </plurals>
+    <plurals name="lyrics_cached_count">
+        <item quantity="other">저장된 가사 %1$d개</item>
+    </plurals>
+    <string name="permission_required_title">권한 필요</string>
+    <string name="permission_required_desc">로컬 음악 라이브러리를 표시하려면 오디오 파일 접근 권한을 허용해 주세요.</string>
+    <string name="grant_permission">권한 허용</string>
+    <string name="no_tracks_found">곡을 찾을 수 없습니다</string>
+    <string name="repeat_off">반복 안함</string>
+    <string name="repeat_all">전체 반복</string>
+    <string name="repeat_one">한 곡 반복</string>
+    <string name="speed">속도: %1$.2fx</string>
+</resources>

@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">音樂</string>
+    <string name="tab_playlists">播放清單</string>
+    <string name="tab_albums">專輯</string>
+    <string name="tab_tracks">歌曲</string>
+    <string name="tab_artists">演出者</string>
+    <string name="tab_folders">資料夾</string>
+    <string name="tab_favorites">最愛</string>
+    <string name="search_placeholder">搜尋歌曲、專輯、演出者…</string>
+    <string name="shuffle_all">隨機播放</string>
+    <string name="play">播放</string>
+    <string name="pause">暫停</string>
+    <string name="next">下一首</string>
+    <string name="previous">上一首</string>
+    <string name="queue_title">播放佇列</string>
+    <string name="queue_empty">佇列為空</string>
+    <plurals name="tracks_count">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">%1$d 張專輯</item>
+    </plurals>
+    <plurals name="artists_count">
+        <item quantity="other">%1$d 位演出者</item>
+    </plurals>
+    <plurals name="playlists_count">
+        <item quantity="other">%1$d 個播放清單</item>
+    </plurals>
+    <plurals name="folders_count">
+        <item quantity="other">%1$d 個資料夾</item>
+    </plurals>
+    <plurals name="seconds_count">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <plurals name="minutes_count">
+        <item quantity="other">%1$d 分鐘</item>
+    </plurals>
+    <plurals name="hours_count">
+        <item quantity="other">%1$d 小時</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <plurals name="files_count">
+        <item quantity="other">%1$d 個檔案</item>
+    </plurals>
+    <plurals name="peers_count">
+        <item quantity="other">%1$d 位參與者</item>
+    </plurals>
+    <plurals name="plays_count">
+        <item quantity="other">%1$d 次播放</item>
+    </plurals>
+    <plurals name="lyrics_cached_count">
+        <item quantity="other">已快取 %1$d 首歌詞</item>
+    </plurals>
+    <string name="permission_required_title">需要權限</string>
+    <string name="permission_required_desc">請授予音訊檔案存取權限以顯示本機音樂庫。</string>
+    <string name="grant_permission">授予權限</string>
+    <string name="no_tracks_found">找不到歌曲</string>
+    <string name="repeat_off">關閉重複播放</string>
+    <string name="repeat_all">全部重複</string>
+    <string name="repeat_one">單曲重複</string>
+    <string name="speed">速度：%1$.2fx</string>
+</resources>

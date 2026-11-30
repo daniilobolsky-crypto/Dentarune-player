@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Música</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="tab_albums">Álbuns</string>
+    <string name="tab_tracks">Faixas</string>
+    <string name="tab_artists">Artistas</string>
+    <string name="tab_folders">Pastas</string>
+    <string name="tab_favorites">Favoritos</string>
+    <string name="search_placeholder">Pesquisar faixas, álbuns, artistas…</string>
+    <string name="shuffle_all">Aleatório</string>
+    <string name="play">Reproduzir</string>
+    <string name="pause">Pausa</string>
+    <string name="next">Seguinte</string>
+    <string name="previous">Anterior</string>
+    <string name="queue_title">Fila</string>
+    <string name="queue_empty">A fila está vazia</string>
+    <plurals name="tracks_count">
+        <item quantity="one">%1$d faixa</item>
+        <item quantity="many">%1$d de faixas</item>
+        <item quantity="other">%1$d faixas</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="one">%1$d álbum</item>
+        <item quantity="many">%1$d de álbuns</item>
+        <item quantity="other">%1$d álbuns</item>
+    </plurals>
+    <plurals name="artists_count">
+        <item quantity="one">%1$d artista</item>
+        <item quantity="many">%1$d de artistas</item>
+        <item quantity="other">%1$d artistas</item>
+    </plurals>
+    <plurals name="playlists_count">
+        <item quantity="one">%1$d playlist</item>
+        <item quantity="many">%1$d de playlists</item>
+        <item quantity="other">%1$d playlists</item>
+    </plurals>
+    <plurals name="folders_count">
+        <item quantity="one">%1$d pasta</item>
+        <item quantity="many">%1$d de pastas</item>
+        <item quantity="other">%1$d pastas</item>
+    </plurals>
+    <plurals name="seconds_count">
+        <item quantity="one">%1$d s</item>
+        <item quantity="many">%1$d s</item>
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="minutes_count">
+        <item quantity="one">%1$d min</item>
+        <item quantity="many">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="hours_count">
+        <item quantity="one">%1$d h</item>
+        <item quantity="many">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="many">%1$d de dias</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+    <plurals name="files_count">
+        <item quantity="one">%1$d arquivo</item>
+        <item quantity="many">%1$d de arquivos</item>
+        <item quantity="other">%1$d arquivos</item>
+    </plurals>
+    <plurals name="peers_count">
+        <item quantity="one">%1$d participante</item>
+        <item quantity="many">%1$d de participantes</item>
+        <item quantity="other">%1$d participantes</item>
+    </plurals>
+    <plurals name="plays_count">
+        <item quantity="one">%1$d reprodução</item>
+        <item quantity="many">%1$d de reproduções</item>
+        <item quantity="other">%1$d reproduções</item>
+    </plurals>
+    <plurals name="lyrics_cached_count">
+        <item quantity="one">%1$d letra em cache</item>
+        <item quantity="many">%1$d de letras em cache</item>
+        <item quantity="other">%1$d letras em cache</item>
+    </plurals>
+    <string name="permission_required_title">Permissão necessária</string>
+    <string name="permission_required_desc">Conceda acesso aos arquivos de áudio para exibir sua biblioteca local.</string>
+    <string name="grant_permission">Conceder permissão</string>
+    <string name="no_tracks_found">Nenhuma faixa encontrada</string>
+    <string name="repeat_off">Repetição desativada</string>
+    <string name="repeat_all">Repetir todas</string>
+    <string name="repeat_one">Repetir uma</string>
+    <string name="speed">Velocidade: %1$.2fx</string>
+</resources>

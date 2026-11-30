@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Musik</string>
+    <string name="tab_playlists">Playlist</string>
+    <string name="tab_albums">Album</string>
+    <string name="tab_tracks">Lagu</string>
+    <string name="tab_artists">Artis</string>
+    <string name="tab_folders">Folder</string>
+    <string name="tab_favorites">Favorit</string>
+    <string name="search_placeholder">Cari lagu, album, artis…</string>
+    <string name="shuffle_all">Acak</string>
+    <string name="play">Putar</string>
+    <string name="pause">Jeda</string>
+    <string name="next">Berikutnya</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="queue_title">Antrean</string>
+    <string name="queue_empty">Antrean kosong</string>
+    <plurals name="tracks_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="artists_count">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <plurals name="playlists_count">
+        <item quantity="other">%1$d playlist</item>
+    </plurals>
+    <plurals name="folders_count">
+        <item quantity="other">%1$d folder</item>
+    </plurals>
+    <plurals name="seconds_count">
+        <item quantity="other">%1$d dtk</item>
+    </plurals>
+    <plurals name="minutes_count">
+        <item quantity="other">%1$d mnt</item>
+    </plurals>
+    <plurals name="hours_count">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="files_count">
+        <item quantity="other">%1$d file</item>
+    </plurals>
+    <plurals name="peers_count">
+        <item quantity="other">%1$d peserta</item>
+    </plurals>
+    <plurals name="plays_count">
+        <item quantity="other">%1$d kali diputar</item>
+    </plurals>
+    <plurals name="lyrics_cached_count">
+        <item quantity="other">%1$d lirik tersimpan</item>
+    </plurals>
+    <string name="permission_required_title">Izin Diperlukan</string>
+    <string name="permission_required_desc">Berikan izin akses file audio untuk menampilkan pustaka musik lokal Anda.</string>
+    <string name="grant_permission">Berikan Izin</string>
+    <string name="no_tracks_found">Lagu tidak ditemukan</string>
+    <string name="repeat_off">Ulangi mati</string>
+    <string name="repeat_all">Ulangi semua</string>
+    <string name="repeat_one">Ulangi satu</string>
+    <string name="speed">Kecepatan: %1$.2fx</string>
+</resources>

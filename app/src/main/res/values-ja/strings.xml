@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">ミュージック</string>
+    <string name="tab_playlists">プレイリスト</string>
+    <string name="tab_albums">アルバム</string>
+    <string name="tab_tracks">曲</string>
+    <string name="tab_artists">アーティスト</string>
+    <string name="tab_folders">フォルダ</string>
+    <string name="tab_favorites">お気に入り</string>
+    <string name="search_placeholder">曲、アルバム、アーティストを検索…</string>
+    <string name="shuffle_all">シャッフル</string>
+    <string name="play">再生</string>
+    <string name="pause">一時停止</string>
+    <string name="next">次へ</string>
+    <string name="previous">前へ</string>
+    <string name="queue_title">再生待ち</string>
+    <string name="queue_empty">再生待ちリストは空です</string>
+    <plurals name="tracks_count">
+        <item quantity="other">%1$d 曲</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">%1$d アルバム</item>
+    </plurals>
+    <plurals name="artists_count">
+        <item quantity="other">%1$d アーティスト</item>
+    </plurals>
+    <plurals name="playlists_count">
+        <item quantity="other">%1$d プレイリスト</item>
+    </plurals>
+    <plurals name="folders_count">
+        <item quantity="other">%1$d フォルダ</item>
+    </plurals>
+    <plurals name="seconds_count">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <plurals name="minutes_count">
+        <item quantity="other">%1$d 分</item>
+    </plurals>
+    <plurals name="hours_count">
+        <item quantity="other">%1$d 時間</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="other">%1$d 日</item>
+    </plurals>
+    <plurals name="files_count">
+        <item quantity="other">%1$d ファイル</item>
+    </plurals>
+    <plurals name="peers_count">
+        <item quantity="other">%1$d 人の参加者</item>
+    </plurals>
+    <plurals name="plays_count">
+        <item quantity="other">%1$d 回再生</item>
+    </plurals>
+    <plurals name="lyrics_cached_count">
+        <item quantity="other">保存済み歌詞 %1$d 件</item>
+    </plurals>
+    <string name="permission_required_title">権限が必要です</string>
+    <string name="permission_required_desc">ローカルの音楽ライブラリを表示するには、オーディオファイルへのアクセスを許可してください。</string>
+    <string name="grant_permission">権限を許可</string>
+    <string name="no_tracks_found">曲が見つかりません</string>
+    <string name="repeat_off">リピートオフ</string>
+    <string name="repeat_all">全曲リピート</string>
+    <string name="repeat_one">1曲リピート</string>
+    <string name="speed">速度: %1$.2fx</string>
+</resources>
